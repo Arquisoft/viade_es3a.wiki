@@ -1,0 +1,22 @@
+=== Participants
+
+* Carlos Menéndez
+* Andrés Ángel Gonzalez
+* Andrea Lopez 
+* Christian Gabriel
+* Elena Díaz Gutierrez
+* Iván Rodriguez
+
+=== Main Points
+
+General team organization.
+
+=== Decisions
+
+Meeting records realization will be rotatory. 
+We will follow the order of the list above if possible.
+
+=== Tasks
+
+For the next meeting, start sudying the basic concepts of Solid and React Native
+
