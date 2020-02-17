@@ -1,0 +1,34 @@
+=== Participants
+
+* Carlos Menéndez
+* Andrés Ángel Gonzalez
+* Andrea López 
+* Christian Gabriel
+* Elena Díaz Gutierrez
+* Iván Rodríguez
+* María González Gancedo
+
+=== Main Points
+
+Documentation creation
+
+=== Decisions
+
+Everybody must do one point of the documentation. The work distribution is establised in the next list:
+
+
+* 4 - Solution strategy	-> Andrea
+* 5 - Building block view -> María
+* 6 - Runtime view -> Elena
+* 7 - Deployment view -> Andrés
+* 8 - Concepts -> Christian
+* 9 - Design decisions -> Carlos
+* 10 - Quality scenarios -> Iván
+
+We agree to finish documentation before Saturday.
+
+=== Tasks
+
+For the next meeting, finish the documentation and search information 
+about Google Maps API and if it has an open source license. 
+
