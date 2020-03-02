@@ -6,3 +6,4 @@
 * [10/02/2020](https://github.com/Arquisoft/viade_es3a/wiki/10-02-2020)
 * [17/02/2020](https://github.com/Arquisoft/viade_es3a/wiki/17-02-2020)
 * [24/02/2020](https://github.com/Arquisoft/viade_es3a/wiki/24-02-2020)
+* [02/03/2020](https://github.com/Arquisoft/viade_es3a/wiki/02-03-2020)
