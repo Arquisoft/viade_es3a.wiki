@@ -1,0 +1,21 @@
+# Participants
+* Elena Díaz Gutiérrez
+* Andrés Ángel González
+* María González Gancedo
+* Andrea López Suárez
+* Christian Gabriel Rodríguez Suárez
+* Iván Rodríguez Ovín
+* Carlos Menéndez Martínez
+
+# Main points
+In this meeting we split the work for the next weeks.
+
+# Decisions
+
+The work will be divided as such:
+
+* Show routes on map - Andrea and María
+* Share routes with a friend- Carlos Menéndez Martínez
+* Add photos and videos - Iván and Elena
+* Parse routes - Christian
+* Only accept specific files - Andrés
